@@ -33,7 +33,6 @@
 | **[📋 AI_PM](https://github.com/learn-to-grow/AI_PM)** | Applying AI / LLMs to product-management workflows | `Jupyter` |
 | **[🌐 Deepak_Pai_Portfolio](https://github.com/learn-to-grow/Deepak_Pai_Portfolio)** | Portfolio of projects and experiments | `Web` |
 
-> 💡 _Pin these on your profile and give each repo a one-line description + topics so visitors instantly get what they are._
 
 ---
 
