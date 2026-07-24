@@ -33,6 +33,18 @@
 | **[📋 AI_PM](https://github.com/learn-to-grow/AI_PM)** | Applying AI / LLMs to product-management workflows | `Jupyter` |
 | **[🌐 Deepak_Pai_Portfolio](https://github.com/learn-to-grow/Deepak_Pai_Portfolio)** | Portfolio of projects and experiments | `Web` |
 
+---
+
+## 📚 Publications
+
+7 peer-reviewed papers (IEEE & journals, 2025–2026) on applied AI/ML across enterprise systems, finance, education, and DevSecOps. A few highlights:
+
+- **HydraScale: Trust-Coupled Elastic Scaling for Federated CI/CD Pipelines** — MLISE 2026 · [DOI](https://doi.org/10.1109/MLISE70044.2026.11607515)
+- **Audit-Ready Fraud Detection: Gradient Boosting + SHAP for GDPR/SOX** — ICAISET 2026 · [DOI](https://doi.org/10.1109/ICAISET66439.2026.11541999)
+- **Student Dropout Prediction in East African Secondary Schools** — ICAISET 2026 · [DOI](https://doi.org/10.1109/ICAISET66439.2026.11541779)
+- **FEMS-TTC-PPM: Multi-Layered AI Governance Framework for Financial Institutions** — Scientific Culture 2026 · [DOI](https://doi.org/10.5281/zenodo.122.12687)
+
+📖 **[See all publications →](https://github.com/learn-to-grow/Publications)**
 
 ---
 
@@ -60,7 +72,7 @@
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.shion.dev/api?username=learn-to-grow&theme=radical&hide_border=true&include_all_commits=false&count_private=false&show_icons=true" />
+<img height="180em" src="https://github-readme-stats.shion.dev/api?username=learn-to-grow&theme=radical&hide_border=true&include_all_commits=false&count_private=false&show_icons=true&hide_rank=true" />
 <img height="180em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=learn-to-grow&theme=radical&hide_border=true&include_all_commits=false&count_private=false&layout=compact" />
 
 <img src="https://streak-stats.demolab.com/?user=learn-to-grow&theme=radical&hide_border=true" alt="GitHub Streak" />
