@@ -19,7 +19,7 @@
 
 🔭 **Working on:** ML pipelines, LLM fine-tuning experiments<br>
 🤝 **Collab on:** open-source data tools, RAG / agent projects<br>
-🌱 **Learning:** MLOps, vector DBs, prompt engineering<br>
+🌱 **Learning:** MLOps, vector DBs, harness and loop engineering<br>
 💬 **Ask me about:** LLMs, Python, data pipelines, model eval<br>
 ⚡ **Fun fact:** I've named more pandas DataFrames `df2_final_FINAL` than I'd like to admit.
 
