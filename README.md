@@ -1,13 +1,4 @@
-## Hi there 👋
-
-<!--
-**learn-to-grow/learn-to-grow** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...# 💫 About Me:
+# 💫 About Me:
 🔭 Working on: ML pipelines, LLM fine-tuning experiments<br>🤝 Collab on: open-source data tools, RAG/agent projects<br>🌱 Learning: MLOps, vector DBs, prompt engineering<br>💬 Ask me about: LLMs, Python, data pipelines, model eval<br>⚡ Fun fact: I've named more pandas DataFrames 'df2_final_FINAL' than I'd like to admit.
 
 
@@ -28,9 +19,3 @@ Here are some ideas to get you started:
 [![](https://komarev.com/ghpvc/?username=learn-to-grow&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
